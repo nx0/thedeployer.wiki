@@ -4,17 +4,17 @@ This only works in a Debian based environment but it's not hard to adapt the scr
 
 # Installation
 
-> apt-get -y install parallel
+> apt-get -y install **parallel fping**
 
 # Basic usage
 ## Configure a deploy
 > edit **config/deploy.cfg**
 
 ### Configure hosts
-> edit host.cfg
+> edit **host.cfg**
 
 ### Setting ip's
-> edit config/ip.cfg
+> edit **config/ip.cfg**
 
 Due to limitations this is only valid for Debian based systems.
 
