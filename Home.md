@@ -6,6 +6,8 @@ This only works in a Debian based environment but it's not hard to adapt the scr
 
 > apt-get -y install **parallel fping**
 
+# Main components
+
 # Basic usage
 ## Configure a deploy
 > edit **config/deploy.cfg**
