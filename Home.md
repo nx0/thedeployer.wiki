@@ -12,8 +12,10 @@ This only works in a Debian based environment but it's not hard to adapt the scr
 
 ### Configure hosts
 > edit host.cfg
+
 ### Setting ip's
 > edit config/ip.cfg
+
 Due to limitations this is only valid for Debian based systems.
 
 ### Perform a deploy
