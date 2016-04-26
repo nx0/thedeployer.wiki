@@ -12,7 +12,7 @@ This only works in a Debian based environment but it's not hard to adapt the scr
 * vm.sh: Perform actions related with the state of vm's... start,stop, etc...
 
 ## Background
-* autoname.sh: Generate a funny name for your machine.
+* **autoname.sh:** Generate a funny name for your machine.
 * clustate.sh: Connect with all machines in your environment to gather the status of the vm's.
 * ip.sh: Choose an ip address for your machine.
 
