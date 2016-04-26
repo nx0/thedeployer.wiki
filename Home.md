@@ -7,6 +7,13 @@ This only works in a Debian based environment but it's not hard to adapt the scr
 > apt-get -y install **parallel fping**
 
 # Main components
+* deploy.sh
+* lsvm.sh
+* vm.sh
+## Background
+* autoname.sh
+* clustate.sh
+* ip.sh
 
 # Basic usage
 ## Configure a deploy
