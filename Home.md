@@ -7,14 +7,14 @@ This only works in a Debian based environment but it's not hard to adapt the scr
 > apt-get -y install **parallel fping**
 
 # Main components
-* deploy.sh
-* lsvm.sh
-* vm.sh
+* deploy.sh: Perform a deploy based on the file located in: cfg/deploy.cfg
+* lsvm.sh: List the state of the machines in the environment.
+* vm.sh: Perform actions related with the state of vm's... start,stop, etc...
 
 ## Background
-* autoname.sh
-* clustate.sh
-* ip.sh
+* autoname.sh: Generate a funny name for your machine.
+* clustate.sh: Connect with all machines in your environment to gather the status of the vm's.
+* ip.sh: Choose an ip address for your machine.
 
 # Basic usage
 ## Configure a deploy
