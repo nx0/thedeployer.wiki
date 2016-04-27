@@ -1,10 +1,13 @@
 Welcome to the thedeployer wiki!
 # Limitations
-This only works in a Debian based environment but it's not hard to adapt the script to work in other S.O
+This only works in a Debian based environment but it's not hard to adapt the script to work in other distros.
 
 # Installation
-
+## Local server
 > apt-get -y install **parallel fping**
+
+## Remote server
+Copy the content of the local folder **server/** inside of (/opt/vmcreator/) to all of your machines you will be use to running kvm.
 
 # Main components
 * **deploy.sh:** Perform a deploy based on the file located in: cfg/deploy.cfg
