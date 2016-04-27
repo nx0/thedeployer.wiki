@@ -79,6 +79,7 @@ The format of the file is:
 ### Perform a deploy
 Just run:
 > ./deploy.sh 
+
 or
 > ./deploy.sh cfg/deployfile.cfg
 
