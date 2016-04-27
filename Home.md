@@ -13,7 +13,8 @@ Welcome to the thedeployer wiki!
 ## Remote server
 * Copy the content of the local folder **server/** inside of (/opt/vmcreator/) to all of your machines you will be use to running kvm guesses.
 * Plus, you will need to install the packages in order to create the vm from the scripts:
-> apt-get -y install virt-builder virt-install
+
+> apt-get -y install **virt-builder virt-install**
 
 # Main components
 * **deploy.sh:** Perform a deploy based on the file located in: **cfg/deploy.cfg**
@@ -65,7 +66,7 @@ Specifying **distrib** you force the script to deploy the vm's in a specific hos
 ### Configure hosts
 > edit **host.cfg**
 
-The hosts you will be use to run your vm's. The format for the file is: `hostname:ip:zone` (notice the separators **:**)
+The hosts you will be use to run your vm's. The format for the file is: `hostname:ip:zone` (notice the separators **":"**)
 
 
 ### Setting ip's
@@ -73,7 +74,7 @@ The hosts you will be use to run your vm's. The format for the file is: `hostnam
 
 And insert all ip's you want to use to your infrastructure.
 The format of the file is:
-`ip:netmask:broadcast:gateway` (notice the separators **:**)
+`ip:netmask:broadcast:gateway` (notice the separators **":"**)
 
 ### Perform a deploy
 Just run:
